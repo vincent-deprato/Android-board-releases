@@ -1,7 +1,7 @@
 {
-    "versionCode":  30,
-    "versionName":  "0.9.12-beta",
+    "versionCode":  31,
+    "versionName":  "0.9.13-beta",
     "apkUrl":  "https://raw.githubusercontent.com/vincent-deprato/Android-board-releases/main/app-beta.apk",
-    "sha256":  "0648274a65476f637a9baf2d2160a945460272da712506145cc9c92ba2a98128",
-    "releaseNotes":  "fix calendrier"
+    "sha256":  "0f17bd7612639fe7e26482f57669d7f0811fd761b2754b21bf9515966159835f",
+    "releaseNotes":  "fix refresh"
 }
