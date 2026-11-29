@@ -1,7 +1,7 @@
 {
-    "versionCode":  32,
-    "versionName":  "0.9.14-beta",
+    "versionCode":  33,
+    "versionName":  "0.9.15-beta",
     "apkUrl":  "https://raw.githubusercontent.com/vincent-deprato/Android-board-releases/main/app-beta.apk",
-    "sha256":  "976273bf587ad8d290b50609114c4fcfef45375b9eb5d364a75d49d5e60148cd",
-    "releaseNotes":  "creation de recette"
+    "sha256":  "c0f7a8472f69c9781bc55cf0751d5eb44350f19627f6274dbdebc455af3cff4a",
+    "releaseNotes":  "modif de tâche"
 }
