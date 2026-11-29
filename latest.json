@@ -1,7 +1,7 @@
 {
-    "versionCode":  23,
-    "versionName":  "0.9.5",
+    "versionCode":  34,
+    "versionName":  "0.9.6",
     "apkUrl":  "https://raw.githubusercontent.com/vincent-deprato/Android-board-releases/main/app-release.apk",
-    "sha256":  "99e69ec3b4c5e1b69db96be27d1785c4e245c90a487b184a17a621436f5fede3",
-    "releaseNotes":  "ajout version beta"
+    "sha256":  "58ce961164452c4d5dff09293ce190774092fb0043b93a3c0a2df6fb43194e2a",
+    "releaseNotes":  "dernieres ameliarations"
 }
