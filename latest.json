@@ -1,7 +1,7 @@
 {
-    "versionCode":  34,
-    "versionName":  "0.9.6",
+    "versionCode":  36,
+    "versionName":  "0.9.7",
     "apkUrl":  "https://raw.githubusercontent.com/vincent-deprato/Android-board-releases/main/app-release.apk",
-    "sha256":  "58ce961164452c4d5dff09293ce190774092fb0043b93a3c0a2df6fb43194e2a",
-    "releaseNotes":  "dernieres ameliarations"
+    "sha256":  "b512d6bd343982fbdd267173e14a5aa97ba89a5c5ef97a69e01e62afb5afef25",
+    "releaseNotes":  "Add IA"
 }
